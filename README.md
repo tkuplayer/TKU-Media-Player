@@ -1,6 +1,6 @@
 # TKU Media Player
 
-**TKU Media Player** is a free, lightweight, and easy-to-use desktop audio and video media player for Windows. Designed for everyday media playback and editing, it combines a clean media player with built-in video cutting, audio cutting, karaoke, and subtitle tools.
+is a free, lightweight, and easy-to-use desktop audio and video media player for Windows. Designed for everyday media playback and editing, it combines a clean media player with built-in video cutting, audio cutting, karaoke, and subtitle tools.
 
 ---
 
