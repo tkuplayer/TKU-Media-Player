@@ -1,50 +1,54 @@
-TKU Player
+# TKU Media Player
 
-
-> **Your complete daily media toolkit** — cut, trim, and play audio & video, create and transcribe subtitles, enjoy karaoke, and explore built-in everyday media utilities in one free, unified app.
-
----
-
-## ✨ Features
-
-* **🎬 Video & Audio Playback**
-  Smooth, everyday playback for your local audio and video files with clean, intuitive controls.
-* **✂️ Video & Audio Cutting**
-  Quickly cut, trim, and extract clips from your media files without complex editing timelines.
-* **🎤 Karaoke Mode**
-  Built-in karaoke support so you can sing along to your favorite tracks right inside the player.
-* **📝 Subtitle Creation**
-  Create, edit, and sync subtitles effortlessly for movies, clips, and personal videos.
-* **🗣️ Subtitle Transcribing**
-  Automatically transcribe audio and video tracks into readable, time-aligned subtitle files.
-* **🛠️ All-in-One Everyday Utilities**
-  Designed to bring essential daily media tasks together under a single, lightweight roof.
+**TKU Media Player** is a free, lightweight, and easy-to-use desktop audio and video media player for Windows. Designed for everyday media playback and editing, it combines a clean media player with built-in video cutting, audio cutting, karaoke, and subtitle tools.
 
 ---
 
-## 📥 Download & Installation
+## Download TKU Media Player (Free for Windows)
 
-Check the [**Releases**](https://github.com/tkuplayer/TKU-Media-Player/releases) section on the right sidebar to download the latest build for your system.
+Get the latest installation file directly from GitHub Releases:
 
-1. Go to the **Releases** page.
-2. Download the latest installer or archive (`.exe` / `.zip`).
-3. Extract or run the installer and launch **TKU Media Player**.
+👉 **[Download TKU Media Player (Latest Release)](https://github.com/tkuplayer/TKU-Media-Player/releases/latest)**
 
----
+*(Safe, free, and open-source software for Windows PC.)*
 
-## 🎯 Vision
-
-**TKU Media Player** is built around a simple dream: creating free, genuinely helpful software for everyday people. No cluttered paywalls, no juggling five separate apps for basic media tasks — just the tools you need in one place.
+> **Coming Soon:** **Linux** and **Android** versions are currently in development and will be available soon!
 
 ---
 
-## 🤝 Feedback & Contributions
+## Key Features
 
-Found a bug, have a feature idea, or want to suggest an improvement? Feel free to open an [**Issue**](https://github.com/tkuplayer/TKU-Media-Player/issues) in this repository.
+* **Smooth Audio & Video Playback:** Play all your favorite media files with clean, responsive controls.
+* **Video Cutter:** Quickly trim and cut video clips without complicated editing software.
+* **Audio Cutter:** Cut, trim, and extract audio segments effortlessly.
+* **Karaoke Support:** Enjoy karaoke playback features directly inside the player.
+* **Subtitle Creation & Transcription:** Create, edit, and transcribe subtitles for your videos and movies.
+* **Free & Lightweight:** Built for fast performance with a simple, clutter-free interface.
 
 ---
 
-## 📄 License
+## How to Install
 
-This project is intended to be shared freely for the community. 
-```
+1. Click the **[Download TKU Media Player](https://github.com/tkuplayer/TKU-Media-Player/releases/latest)** link above.
+2. Under the **Assets** section of the latest release, download the installer file (e.g., `.exe` or `.msi`).
+3. Run the downloaded installer and follow the on-screen instructions.
+4. Launch **TKU Media Player** and start enjoying your media.
+
+---
+
+## Platform Availability & System Requirements
+
+* **Windows:** Windows 10 / Windows 11 (64-bit) — *Available Now*
+* **Linux:** *Coming Soon*
+* **Android:** *Coming Soon*
+* **Storage:** Minimal disk space required for installation
+
+---
+
+## Feedback & Support
+
+If you find a bug or have a feature suggestion, please open an issue in the [Issues](https://github.com/tkuplayer/TKU-Media-Player/issues) tab of this repository.
+
+---
+
+*Keywords: TKU Media Player, free Windows media player, Linux media player, Android media player, video cutter, audio cutter, subtitle creator, subtitle transcriber, karaoke player, desktop media player*
