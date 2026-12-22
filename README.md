@@ -51,4 +51,4 @@ If you find a bug or have a feature suggestion, please open an issue in the [Iss
 
 ---
 
-*Keywords: TKU Media Player, free Windows media player, Linux media player, Android media player, video cutter, audio cutter, subtitle creator, subtitle transcriber, karaoke player, desktop media player*
+*Keywords: TKU Media Player,TKU, Media, Media Player, Mediaplayer, tkumediaplayer, tku, player, techarts, mirdt, free Windows media player, Linux media player, Android media player, video cutter, audio cutter, subtitle creator, subtitle transcriber, karaoke player, desktop media player*
