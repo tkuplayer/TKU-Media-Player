@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TKU Media Player v1.0.2 — Free 4K Player, Video Editor & Screen Recorder</title>
+  <title>TKU Media Player v1.0.2 — Free 4K Player, Video Editor &amp; Screen Recorder</title>
   <meta name="description" content="A free, lightweight Windows media player, video editor, screen recorder, and local Whisper AI subtitle tool (~171.9 MB installer)." />
   <style>
     :root {
@@ -149,3 +149,420 @@
     }
 
     .btn-primary {
+      background-color: var(--accent);
+      color: #0b0d0e;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-dark);
+    }
+
+    .btn-secondary {
+      background-color: var(--card-bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .platform-note {
+      margin-top: 18px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    /* Quick Stats Strip */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin: 12px 0 36px;
+    }
+
+    .stat-item {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      text-align: center;
+    }
+
+    .stat-item strong {
+      display: block;
+      color: var(--accent);
+      font-size: 1.15rem;
+      margin-bottom: 2px;
+    }
+
+    .stat-item span {
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    /* Features */
+    .section {
+      padding: 44px 0 56px;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 1.85rem;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+
+    .section-sub {
+      text-align: center;
+      color: var(--muted);
+      margin-bottom: 36px;
+      font-size: 0.98rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px 24px;
+      transition: border-color 0.2s, background-color 0.2s;
+    }
+
+    .card:hover {
+      border-color: rgba(210, 242, 119, 0.5);
+      background-color: var(--card-hover);
+    }
+
+    .card h3 {
+      color: var(--accent);
+      font-size: 1.12rem;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 12px;
+    }
+
+    .tag {
+      font-size: 0.76rem;
+      color: var(--text);
+      background-color: #1f252a;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px 8px;
+    }
+
+    /* Shortcuts Box */
+    .shortcuts-box {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px 28px;
+      margin-top: 32px;
+    }
+
+    .shortcuts-box h3 {
+      color: #ffffff;
+      font-size: 1.15rem;
+      margin-bottom: 14px;
+    }
+
+    .shortcut-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px 18px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    kbd {
+      display: inline-block;
+      padding: 2px 7px;
+      font-size: 0.8rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      color: var(--accent);
+      background-color: #0b0d0e;
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      margin-right: 6px;
+    }
+
+    /* Privacy Banner */
+    .highlight-box {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 24px 28px;
+      margin-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .highlight-box h3 {
+      color: #ffffff;
+      margin-bottom: 4px;
+      font-size: 1.12rem;
+    }
+
+    .highlight-box p {
+      color: var(--muted);
+      font-size: 0.94rem;
+      max-width: 680px;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 60px;
+      padding: 28px 0 40px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .footer-links a {
+      color: var(--muted);
+    }
+
+    .footer-links a:hover {
+      color: var(--accent);
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding: 56px 0 40px;
+      }
+
+      .nav-links {
+        gap: 14px;
+        font-size: 0.88rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>TKU Media Player</span>
+      </div>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#shortcuts">Shortcuts</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="https://github.com/tkuplayer/TKU-Media-Player" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="badge">Free &bull; v1.0.2 &bull; ~171.9 MB Installer</span>
+      <h1>Play, Record, Edit &amp; Transcribe — <span>All in One App</span></h1>
+      <p>
+        TKU Media Player is a free Windows desktop media player, lightweight video editor,
+        screen recorder, and local Whisper AI subtitle tool — built for speed, stability, and privacy.
+      </p>
+      <div class="cta-group">
+        <a
+          class="btn btn-primary"
+          href="https://github.com/tkuplayer/TKU-Media-Player/releases/latest"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Download for Windows (~171.9 MB)
+        </a>
+        <a
+          class="btn btn-secondary"
+          href="https://github.com/tkuplayer/TKU-Media-Player"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          View on GitHub
+        </a>
+      </div>
+      <p class="platform-note">Windows 10/11 (x64) &bull; No Ads &bull; Linux &amp; Android versions coming soon</p>
+    </section>
+
+    <section class="stats" aria-label="Key highlights">
+      <div class="stat-item">
+        <strong>~171.9 MB</strong>
+        <span>Optimized Windows Installer</span>
+      </div>
+      <div class="stat-item">
+        <strong>30 / 60 FPS</strong>
+        <span>MP4 Screen Recording &amp; WASAPI Audio</span>
+      </div>
+      <div class="stat-item">
+        <strong>4 Languages</strong>
+        <span>Local Whisper (ML, TA, HI, EN)</span>
+      </div>
+      <div class="stat-item">
+        <strong>4 UI Styles</strong>
+        <span>Premiere, FCP, DaVinci, Filmora</span>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <h2 class="section-title">What&rsquo;s New &amp; Included in v1.0.2</h2>
+      <p class="section-sub">Fast, local-first media tools with zero unnecessary bloat.</p>
+
+      <div class="grid">
+        <article class="card">
+          <h3>Screen Capture &amp; Recording</h3>
+          <p>
+            Record full screen, a specific window, or a Snipping-Tool style custom area in crisp MP4
+            with WASAPI system audio, mic input, countdown timer (3s&ndash;15s), PNG/JPEG screenshots,
+            and instant clipboard copy.
+          </p>
+          <div class="tag-row">
+            <span class="tag">30/60 FPS</span>
+            <span class="tag">F9 / F10 Hotkeys</span>
+            <span class="tag">Instant Preview</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Local Whisper AI Subtitles</h3>
+          <p>
+            Powered by <code>whisper.cpp</code> (when available) with selectable offline models
+            (<code>base</code>, <code>small</code>, <code>medium</code>) for accurate transcription,
+            <code>.vtt</code> export, and one-click Apply to video.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Malayalam</span>
+            <span class="tag">Tamil</span>
+            <span class="tag">Hindi</span>
+            <span class="tag">English</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Video Compress &amp; Merge</h3>
+          <p>
+            HandBrake-style encoder and constant-quality presets with estimated output size.
+            Merge multiple clips with per-clip transitions including Zoom &amp; Glitch, plus quick
+            Trim and Add &amp; Play.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Size Estimate</span>
+            <span class="tag">Zoom &amp; Glitch</span>
+            <span class="tag">MP3 Extract</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Voice Enhance &amp; Karaoke</h3>
+          <p>
+            Fine-tune audio with Speech, Music, and Background/Wind noise reduction sliders featuring
+            Original/Enhanced A/B preview, Karaoke lyrics video export, and expanded Equalizer presets.
+          </p>
+          <div class="tag-row">
+            <span class="tag">A/B Preview</span>
+            <span class="tag">Karaoke Export</span>
+            <span class="tag">EQ Presets</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Editor-Style UI &amp; Fonts</h3>
+          <p>
+            Switch toolbar menu styles anytime in Preferences, pick from 6 UI font presets, enjoy
+            compact scroll-free dialogs, transparent subtitle backgrounds, and auto-hiding external
+            playlists in fullscreen.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Premiere Pro</span>
+            <span class="tag">Final Cut Pro</span>
+            <span class="tag">DaVinci Resolve</span>
+            <span class="tag">Filmora</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Global Crash Guard</h3>
+          <p>
+            Built-in stability protection with <code>uncaughtException</code>,
+            <code>unhandledRejection</code>, and <code>child-process-gone</code> logging
+            (<code>crash.log</code>), automatic window recovery, and flicker-free transitions.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Auto-Recovery</span>
+            <span class="tag">crash.log</span>
+            <span class="tag">~171.9 MB</span>
+          </div>
+        </article>
+      </div>
+
+      <div id="shortcuts" class="shortcuts-box">
+        <h3>Handy Keyboard Shortcuts</h3>
+        <div class="shortcut-grid">
+          <div><kbd>Ctrl+Shift+R</kbd> Screen Capture</div>
+          <div><kbd>F9</kbd> Start / Stop Recording</div>
+          <div><kbd>F10</kbd> Pause / Resume Recording</div>
+          <div><kbd>K</kbd> Karaoke Mode</div>
+          <div><kbd>Shift+R</kbd> Restart from Start</div>
+          <div><kbd>Ctrl+B</kbd> Bookmarks</div>
+          <div><kbd>Ctrl+H</kbd> Favorites &amp; History</div>
+          <div><kbd>I</kbd> Media Info</div>
+          <div><kbd>F1</kbd> Help</div>
+        </div>
+      </div>
+
+      <div class="highlight-box">
+        <div>
+          <h3>Your Privacy Comes First</h3>
+          <p>
+            No analytics, no tracking, and no forced uploads. All playback, screen recording, editing,
+            and local Whisper processing happen directly on your Windows PC.
+          </p>
+        </div>
+        <a class="btn btn-secondary" href="privacy.html">Read Privacy Policy</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>&copy; 2026 TKU Media Player</span>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="https://github.com/tkuplayer/TKU-Media-Player/releases" target="_blank" rel="noopener noreferrer">Releases</a>
+        <a href="https://github.com/tkuplayer/TKU-Media-Player" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
