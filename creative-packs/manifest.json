@@ -1,0 +1,22 @@
+{
+  "packs": [
+    {
+      "id": "font-poppins",
+      "kind": "font",
+      "name": "Poppins Bold",
+      "fontFamily": "Poppins",
+      "file": "Poppins-Bold.ttf",
+      "sizeLabel": "160 KB",
+      "url": "https://raw.githubusercontent.com/tkuplayer/TKU-Media-Player/main/creative-packs/fonts/Poppins-Bold.ttf"
+    },
+    {
+      "id": "lut-teal-orange",
+      "kind": "lut",
+      "name": "Teal & Orange LUT",
+      "file": "teal-orange.cube",
+      "sizeLabel": "180 KB",
+      "preset": { "brightness": -0.02, "contrast": 1.18, "saturation": 1.25, "vignette": 0.25 },
+      "url": "https://raw.githubusercontent.com/tkuplayer/TKU-Media-Player/main/creative-packs/luts/teal-orange.cube"
+    }
+  ]
+}
